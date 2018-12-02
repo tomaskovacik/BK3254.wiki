@@ -64,44 +64,79 @@ All of these variables are accessible from main code, check [code](https://githu
     currentVolume = BT.currentVolume;
 }
 ```
-    BTState = CallInProgress;
-    BTState = Connected;
-    BTState = Connecting;
-    BTState = Disconnected;
-    BTState = Disconnected; //init all values
-    BTState = IncomingCall;
-    BTState = OutgoingCall;
-    BTState = Pairing;
+## state of bluetooth
 
-    CallState = Busy;//is this ok?
-    CallState = Idle;
-    CallState = IncomingCall;
-    CallState = OutgoingCall;
+State of bluetooth is indicated by variable BTState which can be one of these:
 
-    MusicState = Idle;
-    MusicState = Idle;	
-    MusicState = Playing;
+ - CallInProgress
+ - Connected
+ - Connecting
+ - Disconnected
+ - IncomingCall
+ - OutgoingCall
+ - Pairing
 
-    PowerState = Off; //reset all values:
-    PowerState = On;
+## state of call
 
-    InputSelected = AUX;
-    InputSelected = BT;
-    InputSelected = FM;
-    InputSelected = SD;
-    InputSelected = USB;
+State of call is indicated by variable CallState which can be one of these:
 
-    MusicMode = RepeatAll;
-    MusicMode = RepeatNone;
-    MusicMode = RepeatOne;
+ - Busy
+ - Idle
+ - IncomingCall
+ - OutgoingCall
 
-    currentVolume = receivedString.substring(3).toInt();
+## state of music
 
-    NumberOfSongs = receivedString.substring(4).toInt();
+State of music is indicated by variable MusicState which can be one of these:
 
-    CurrentlyPlayingSong = receivedString.substring(10).toInt();
+ - Idle
+ - Idle
+ - Playing
 
-    CurrentFrequency = 0;
+## power state
 
-    CurrentPreset = 0;
-    CurrentPreset = receivedString.substring(3).toInt();
+If module is on or off is indicated by variable PowerState which can be one of these:
+
+ - PowerState
+ - PowerState
+
+
+## selected input
+
+Selected input is indicated by variable InputSelected which can be one of these:
+
+ - AUX
+ - BT
+ - FM
+ - SD
+ - USB
+
+## Play mode
+
+Current play mode is indicated by variable ModeOfPlay which can be one of these:
+
+ - RepeatAll
+ - RepeatNone
+ - RepeatOne
+
+# Current volume level
+
+Current volume is hold in variale  currentVolume, values are from 0 to 15;
+
+
+# Number of songs
+
+In mp3(USB) or TF (sdcard) mode number of songs on driver/card is in variable NumberOfSongs.
+
+# Number of played song
+
+In mp3(USB) or TF (sdcard) mode number of song currently played is stored in variable CurrentlyPlayingSong.
+
+# Current frequency
+
+In FM mode current tuned freq is stored in variable CurrentFrequency.
+
+# Current Preset
+
+In FM mode, if preset is used to tune radio, this used preset is stored in variable CurrentPreset.
+
