@@ -1,9 +1,5 @@
 ```c
-BK3254(SoftwareSerial *ser, uint8_t resetPin) // Constructor, 1st param pointer to SoftwareSerial serial
-
-BK3254(NewSoftSerial *ser, uint8_t resetPin) // Constructor, 1st param pointer to NewSoftSerial serial (for arduino older then 1.0
-
-BK3254(HardwareSerial *ser, uint8_t resetPin) // Constructor, 1st param pointer to Hardware serial, 2nd one is
+BK3254((*wareSerial *ser, uint8_t resetPin) // constructor,1st parameter is pointer to serial device (HW,SW), 2nd is pin connected to reset pin of module
 
 ~BK3254() //desctructor
 
