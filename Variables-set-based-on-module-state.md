@@ -66,7 +66,7 @@ All of these variables are accessible from main code, check [code](https://githu
 ```
 ## state of bluetooth
 
-State of bluetooth is indicated by variable BTState which can be one of these:
+State of bluetooth is indicated by variable BTState (uint16_t) which can be one of these:
 
  - CallInProgress
  - Connected
@@ -78,7 +78,7 @@ State of bluetooth is indicated by variable BTState which can be one of these:
 
 ## state of call
 
-State of call is indicated by variable CallState which can be one of these:
+State of call is indicated by variable CallState (uint16_t) which can be one of these:
 
  - Busy
  - Idle
@@ -87,7 +87,7 @@ State of call is indicated by variable CallState which can be one of these:
 
 ## state of music
 
-State of music is indicated by variable MusicState which can be one of these:
+State of music is indicated by variable MusicState (uint16_t) which can be one of these:
 
  - Idle
  - Idle
@@ -95,7 +95,7 @@ State of music is indicated by variable MusicState which can be one of these:
 
 ## power state
 
-If module is on or off is indicated by variable PowerState which can be one of these:
+If module is on or off is indicated by variable PowerState (uint16_t) which can be one of these:
 
  - PowerState
  - PowerState
@@ -103,7 +103,7 @@ If module is on or off is indicated by variable PowerState which can be one of t
 
 ## selected input
 
-Selected input is indicated by variable InputSelected which can be one of these:
+Selected input is indicated by variable InputSelected (uint16_t) which can be one of these:
 
  - AUX
  - BT
@@ -113,7 +113,7 @@ Selected input is indicated by variable InputSelected which can be one of these:
 
 ## Play mode
 
-Current play mode is indicated by variable ModeOfPlay which can be one of these:
+Current play mode is indicated by variable ModeOfPlay (uint16_t) which can be one of these:
 
  - RepeatAll
  - RepeatNone
@@ -121,22 +121,39 @@ Current play mode is indicated by variable ModeOfPlay which can be one of these:
 
 # Current volume level
 
-Current volume is hold in variale  currentVolume, values are from 0 to 15;
+Current volume is hold in variale  currentVolume (uint16_t), values are from 0 to 15;
 
 
 # Number of songs
 
-In mp3(USB) or TF (sdcard) mode number of songs on driver/card is in variable NumberOfSongs.
+In mp3(USB) or TF (sdcard) mode number of songs on driver/card is in variable NumberOfSongs (uint16_t).
 
 # Number of played song
 
-In mp3(USB) or TF (sdcard) mode number of song currently played is stored in variable CurrentlyPlayingSong.
+In mp3(USB) or TF (sdcard) mode number of song currently played is stored in variable CurrentlyPlayingSong (uint16_t).
 
 # Current frequency
 
-In FM mode current tuned freq is stored in variable CurrentFrequency.
+In FM mode current tuned freq is stored in variable CurrentFrequency (uint16_t).
 
 # Current Preset
 
-In FM mode, if preset is used to tune radio, this used preset is stored in variable CurrentPreset.
+In FM mode, if preset is used to tune radio, this used preset is stored in variable CurrentPreset (uint8_t).
 
+# Caller number
+
+(where did I get this? it's not in datasheet!)
+
+Caller number is stored in CallerID variable (String), automaticaly stored when call is in progress, module sent event over serial(which one???) with number and variable is set based on data sent over serial 
+
+# Bluetooth address
+
+If requested (by calling  function getAddress()) module send data to MCU (AD:191919191919\r\n) this contain blue-tooth address '191919191919' which is parsed by calling function getNextEventFromBT() which parse this data and store address in variable BT_ADDR as string.
+
+# Bluetooth name
+
+If requested (by calling  function getName()) module send data to MCU (NA:BK3254\r\n) this contain blue-tooth name 'BK3254' which is parsed by calling function getNextEventFromBT() which parse this data and store blue-tooth name in variable BT_NAME as string.
+
+# Pin
+
+If requested (by calling  function getPinCode()) module send data to MCU (PN:0000\r\n) this contain pin code '0000' which is parsed by calling function getNextEventFromBT() which parse this data and store pin code in variable BT_PIN as string.
