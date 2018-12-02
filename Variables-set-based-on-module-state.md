@@ -64,7 +64,7 @@ All of these variables are accessible from main code, check [code](https://githu
     currentVolume = BT.currentVolume;
 }
 ```
-## state of bluetooth
+## State of bluetooth
 
 State of bluetooth is indicated by variable BTState (uint16_t) which can be one of these:
 
@@ -76,7 +76,7 @@ State of bluetooth is indicated by variable BTState (uint16_t) which can be one 
  - OutgoingCall
  - Pairing
 
-## state of call
+## State of call
 
 State of call is indicated by variable CallState (uint16_t) which can be one of these:
 
@@ -85,11 +85,10 @@ State of call is indicated by variable CallState (uint16_t) which can be one of 
  - IncomingCall
  - OutgoingCall
 
-## state of music
+## State of music
 
 State of music is indicated by variable MusicState (uint16_t) which can be one of these:
 
- - Idle
  - Idle
  - Playing
 
