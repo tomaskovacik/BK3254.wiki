@@ -85,3 +85,34 @@ V1.2
 2016-8-6
 
  integrated TF card playback; integrated mobile U disk playback; support for internal LINE-IN; support for internal FM radio.
+
+not tested
+---------------------------
+https://www.aliexpress.com/item/32960460914.html
+
+on pictures is HYT
+
+X1 in the middle
+
+Support Infrared Remote Control
+5. Support Voice Prompt
+6. Support SD/TF Card Play
+7. Support U-Disk Play
+8. Support FM Radio
+9. Support AUX Input
+10.Support MIC
+11.Support Serial Port AT Command
+12.Support FM Channel Query
+13.Support MP3 Song Number Query
+
+not tested
+---------------------------
+https://www.aliexpress.com/item/32838010222.html
+
+X1 on left
+
+ buttons are on JTAG pins
+
+integrated TF card playback; integrated mobile U disk playback; support for internal LINE-IN; support for internal FM radio.
+
+
