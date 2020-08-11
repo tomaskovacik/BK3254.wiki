@@ -71,10 +71,29 @@ V1.2
 
 buttons on ADC
 
-not tested
 -------------------------
-
+TESTED! SERIAL WORKS!
 https://www.aliexpress.com/item/32833631256.html
+
+WORKS AND LOOKS LIKE V1.4 OF FIRMWARE, NO AUDIO WAS TESTE, NO OTHER FUNCTIONS WHERE TESTED ONLY SERIAL
+log:
+AT+MQ 
+XZX-BK3254-V1.1
+COM+SPIN+1234
+BT_WP
+OK
+IA
+IA
+BT_WP
+AT+MP
+ PN: 1234
+COM+MPM1
+PLAY_M1
+COM+MPM0
+PLAY_M0
+AT+MN
+NA: TEST179
+
 
 X1 on left
 
@@ -86,9 +105,37 @@ V1.2
 
  integrated TF card playback; integrated mobile U disk playback; support for internal LINE-IN; support for internal FM radio.
 
-not tested
+
 ---------------------------
+TESTED! SERIAL WORKS!
 https://www.aliexpress.com/item/32960460914.html
+
+WORKS AND LOOKS LIKE V1.4 OF FIRMWARE, NO AUDIO WAS TESTE, NO OTHER FUNCTIONS WHERE TESTED ONLY SERIAL
+log:
+AT+MQ
+XZX-BK3254-V1.1
+AT+SPIN+1234
+AT+MP
+ PN: 0000
+COM+SPIN+1234
+BT_WP
+OK
+IA
+IA
+BT_WP
+AT+MP
+ PN: 1234
+AT+MN
+NA: TEST139
+COM+SPIN
+EEROR
+COM+MPM0 //"MPM0" //Repeat All Tracks (TF/USB disk mode)  correct: PLAY_ALL\n / error: ERR\n; from firmware 1.4: correct: PLAY_M0 \ n
+PLAY_M0 //"MPM1" //Single loop (TF/USB disk mode)  correct: PLAY_ONE\n / error: ERR\n; rom firmware 1.4: correct: PLAY_M1 \ n
+COM+MPM1
+PLAY_M1
+AT+MP
+ PN: 1234
+
 
 on pictures is HYT
 
