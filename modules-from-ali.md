@@ -1,30 +1,51 @@
 -------------------------
 TESTED! SERIAL WORKS!
+
 https://www.aliexpress.com/item/32833631256.html
 
 WORKS AND LOOKS LIKE V1.4 OF FIRMWARE, NO AUDIO WAS TESTE, NO OTHER FUNCTIONS WHERE TESTED ONLY SERIAL
+
 log:
+
 AT+MQ 
+
 XZX-BK3254-V1.1
+
 COM+SPIN+1234
+
 BT_WP
+
 OK
+
 IA
+
 IA
+
 BT_WP
+
 AT+MP
+
  PN: 1234
+
 COM+MPM1
+
 PLAY_M1
+
 COM+MPM0
+
 PLAY_M0
+
 AT+MN
+
 NA: TEST179
 
+HW OVERVIEW:
 
 X1 on left
 
 bottom text:
+
+F-6888
 
 V1.2
 
@@ -35,38 +56,70 @@ V1.2
 
 ---------------------------
 TESTED! SERIAL WORKS!
+
 https://www.aliexpress.com/item/32960460914.html
 
 WORKS AND LOOKS LIKE V1.4 OF FIRMWARE, NO AUDIO WAS TESTE, NO OTHER FUNCTIONS WHERE TESTED ONLY SERIAL
+
 log:
+
 AT+MQ
+
 XZX-BK3254-V1.1
+
 AT+SPIN+1234
+
 AT+MP
+
  PN: 0000
+
 COM+SPIN+1234
+
 BT_WP
+
 OK
+
 IA
+
 IA
+
 BT_WP
+
 AT+MP
- PN: 1234
-AT+MN
-NA: TEST139
-COM+SPIN
-EEROR
-COM+MPM0 //"MPM0" //Repeat All Tracks (TF/USB disk mode)  correct: PLAY_ALL\n / error: ERR\n; from firmware 1.4: correct: PLAY_M0 \ n
-PLAY_M0 //"MPM1" //Single loop (TF/USB disk mode)  correct: PLAY_ONE\n / error: ERR\n; rom firmware 1.4: correct: PLAY_M1 \ n
-COM+MPM1
-PLAY_M1
-AT+MP
+
  PN: 1234
 
+AT+MN
+
+NA: TEST139
+
+COM+SPIN
+
+EEROR
+
+COM+MPM0 //"MPM0" //Repeat All Tracks (TF/USB disk mode)  correct: PLAY_ALL\n / error: ERR\n; from firmware 1.4: correct: PLAY_M0 \ n
+
+PLAY_M0 //"MPM1" //Single loop (TF/USB disk mode)  correct: PLAY_ONE\n / error: ERR\n; rom firmware 1.4: correct: PLAY_M1 \ n
+
+COM+MPM1
+
+PLAY_M1
+
+AT+MP
+
+ PN: 1234
 
 on pictures is HYT
 
 X1 in the middle
+
+bottom text:
+
+F-6888
+
+V1.2
+
+2016-8-6
 
 Support Infrared Remote Control
 5. Support Voice Prompt
@@ -78,7 +131,7 @@ Support Infrared Remote Control
 11.Support Serial Port AT Command
 12.Support FM Channel Query
 13.Support MP3 Song Number Query
-
+-------------------------------------------------
 https://www.aliexpress.com/item/4001132372621.html
 
 cap fix on pin 
