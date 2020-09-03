@@ -6,16 +6,18 @@ take care what module you buy, where are version which did not have support for 
 
 <a href="https://www.aliexpress.com/item/1-pcs-BK3254-Bluetooth-Module-4-1-F6888-Stereo-Audio-Module-FM-Radio-TF-Card-U/32833631256.html">This module at aliexpress</a> works with my breadboard adapter, at least one I buy few months back.
 
-<a href="https://www.aliexpress.com/item/BK3254-Bluetooth-4-1-stereo-audio-module-support-FM-radio-TF-card-U-disk-infrared-remote/32811949610.html">This one</a> has only BT and AUX funtionality, it make poping noise, then module is switching between internaly generated sounds and BT or while swtching from BT to AUX, probably need to use mute pin for muting poweramp, buttons areon ADC, in this PDF:  https://github.com/tomaskovacik/kicad-library/blob/master/library/datasheet/F-6888_bk3254/F-6888_BK3254_datasheet.pdf. I need to state that module which I receive hase these markings: F-6888, V1.2 2016-8-6, so this is not indication of anything!, shame :(
+<a href="https://www.aliexpress.com/item/BK3254-Bluetooth-4-1-stereo-audio-module-support-FM-radio-TF-card-U-disk-infrared-remote/32811949610.html">This one</a> has only BT and AUX functionality, it's making popping noise, then the module is switching between internally generated sounds ("bluetooth mode", "AUX in mode") and BT or while switching from BT to AUX, probably need to use the mute pin for muting power amp, buttons are on ADC, in this PDF:  https://github.com/tomaskovacik/kicad-library/blob/master/library/datasheet/F-6888_bk3254/F-6888_BK3254_datasheet.pdf. I need to test this. Module which I receive has these markings: F-6888, V1.2 2016-8-6, so this is not an indication of anything! , shame :(
 
--------------------------
-TESTED! SERIAL WORKS!
+# TESTED MODULES:
 
-https://www.aliexpress.com/item/32833631256.html
 
-WORKS AND LOOKS LIKE V1.4 OF FIRMWARE, NO AUDIO WAS TESTE, NO OTHER FUNCTIONS WHERE TESTED ONLY SERIAL
+URL | UART | BT | FM | SD | USB | AUX | BUTTONS | BACK MARKINGS | X1 position | FW version
+---|--- |---| ---|--- | --- | --- | --- | --- | --- | ---
+https://www.aliexpress.com/item/32833631256.html | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | LEFT | propbably 1.4 - see log
+https://www.aliexpress.com/item/32960460914.html | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | middle | propbably 1.4 - see log
 
-log:
+---------------------
+log 32833631256.html:
 
 AT+MQ 
 
@@ -49,29 +51,8 @@ AT+MN
 
 NA: TEST179
 
-HW OVERVIEW:
-
-X1 on left
-
-bottom text:
-
-F-6888
-
-V1.2
-
-2016-8-6
-
- integrated TF card playback; integrated mobile U disk playback; support for internal LINE-IN; support for internal FM radio.
-
-
 ---------------------------
-TESTED! SERIAL WORKS!
-
-https://www.aliexpress.com/item/32960460914.html
-
-WORKS AND LOOKS LIKE V1.4 OF FIRMWARE, NO AUDIO WAS TESTE, NO OTHER FUNCTIONS WHERE TESTED ONLY SERIAL
-
-log:
+32960460914.html log:
 
 AT+MQ
 
@@ -109,9 +90,9 @@ EEROR
 
 COM+MPM0 //"MPM0" //Repeat All Tracks (TF/USB disk mode)  correct: PLAY_ALL\n / error: ERR\n; from firmware 1.4: correct: PLAY_M0 \ n
 
-PLAY_M0 //"MPM1" //Single loop (TF/USB disk mode)  correct: PLAY_ONE\n / error: ERR\n; rom firmware 1.4: correct: PLAY_M1 \ n
+PLAY_M0 
 
-COM+MPM1
+COM+MPM1 //"MPM1" //Single loop (TF/USB disk mode)  correct: PLAY_ONE\n / error: ERR\n; rom firmware 1.4: correct: PLAY_M1 \ n
 
 PLAY_M1
 
@@ -119,17 +100,10 @@ AT+MP
 
  PN: 1234
 
+notes:
 on pictures is HYT
 
-X1 in the middle
-
-bottom text:
-
-F-6888
-
-V1.2
-
-2016-8-6
+overview of ali site:
 
 Support Infrared Remote Control
 5. Support Voice Prompt
@@ -141,8 +115,9 @@ Support Infrared Remote Control
 11.Support Serial Port AT Command
 12.Support FM Channel Query
 13.Support MP3 Song Number Query
+
 -------------------------------------------------
-https://www.aliexpress.com/item/4001132372621.html
+https://www.aliexpress.com/item/4001132372621.html | ? | ? | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | middle | propbably 1.4 - see log
 
 cap fix on pin 
 
