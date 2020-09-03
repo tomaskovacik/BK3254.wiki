@@ -13,11 +13,11 @@ take care what module you buy, where are version which did not have support for 
 
 URL | UART | BT | FM | SD | USB | AUX | BUTTONS | BACK MARKINGS | X1 position | FW version
 ---|--- |---| ---|--- | --- | --- | --- | --- | --- | ---
-https://www.aliexpress.com/item/32833631256.html | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | LEFT | propbably 1.4 - see log
-https://www.aliexpress.com/item/32960460914.html | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | middle | propbably 1.4 - see log
+[32833631256.html](https://www.aliexpress.com/item/32833631256.html) | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | LEFT | propbably 1.4 - see log
+[32960460914.html](https://www.aliexpress.com/item/32960460914.html) | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | middle | propbably 1.4 - see log
 
 ---------------------
-log 32833631256.html:
+[32833631256.html](https://www.aliexpress.com/item/32833631256.html) log:
 
 AT+MQ 
 
@@ -52,7 +52,7 @@ AT+MN
 NA: TEST179
 
 ---------------------------
-32960460914.html log:
+[32960460914.html](https://www.aliexpress.com/item/32960460914.html) log:
 
 AT+MQ
 
@@ -117,7 +117,7 @@ Support Infrared Remote Control
 13.Support MP3 Song Number Query
 
 -------------------------------------------------
-https://www.aliexpress.com/item/4001132372621.html | ? | ? | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | middle | propbably 1.4 - see log
+[4001132372621.html](https://www.aliexpress.com/item/4001132372621.html) | ? | ? | ? | ? | ? | ? | ? | ? | middle | ?
 
 cap fix on pin 
 
@@ -143,7 +143,7 @@ V1.1
 
 not tested
 ------------------------------------------------------------------------------------------------
-https://www.aliexpress.com/item/1000005371900.html
+[1000005371900.html](https://www.aliexpress.com/item/1000005371900.html) | ? | ? | ? | ? | ? | ? | ? | ? | middle | ?
 
 X1 on left
 
