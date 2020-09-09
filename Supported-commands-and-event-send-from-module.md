@@ -69,7 +69,7 @@ tested on 1.2 board almost all works, check notes below table
 |Serial command |Parameter Description | Instruction Description Function | Responce|
 |---------------|----------------------|----------------------------------|---------|
 |COM+MP3AUTOPLYxx|U plate/ TF Mode: xx : " ON "On Autoplay xx : " OFF "Turn off Autoplay support power-down to save the default open automatically play|Autoplay settings|COM + MP3AUTOPLYON \r\n Autoplay On COM + MP3AUTOPLYOFF\r\n Turn off Autoplay effective immediately|
-|COM+MP3AUTOPLY||Query Autoplay Set up | COM + MP3AUTOPLY\r\n ON: MP3AUTOPLYON\n shut down: MP3AUTOPLYOFF\n|
+|COM+MMP3AUTOPLY||Query Autoplay Set up | COM + MP3AUTOPLY\r\n ON: MP3AUTOPLYON\n shut down: MP3AUTOPLYOFF\n|
 
 
 ## Query / feedback command
