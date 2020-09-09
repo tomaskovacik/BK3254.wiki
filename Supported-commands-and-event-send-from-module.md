@@ -85,7 +85,7 @@ tested on 1.2 board almost all works, check notes below table
 |COM+MTONE\r\n| Query state of voice info| TONEON\r\n : voice info enabled, TONEOFF\r\n: voice info off|
 |COM+MGOBACK\r\n|Query set of back to even state|ON: GOBACKON\r\n; OFF: GOBACKOFF\r\n|
 |COM+MCALL\r\n|Query Call|ON: CALLON\r\n;OFF CALLOFF\r\n|
-|COM+MP3AUTOPLY\r\n|Query Autoplay Set up|ON: MP3AUTOPLYON\n shut down: MP3AUTOPLYOFF\n|
+|COM+MMP3AUTOPLY\r\n|Query Autoplay Set up|ON: MP3AUTOPLYON\n shut down: MP3AUTOPLYOFF\n|
 
 NOTES: AT+MP droped in version 1.4, based on info in datasheet, untested if it's true
 
