@@ -4,10 +4,6 @@ take care what module you buy, where are version which did not have support for 
 
 <img src="https://raw.githubusercontent.com/tomaskovacik/BK3254/master/bk3254_only_BT.png">
 
-<a href="https://www.aliexpress.com/item/1-pcs-BK3254-Bluetooth-Module-4-1-F6888-Stereo-Audio-Module-FM-Radio-TF-Card-U/32833631256.html">This module at aliexpress</a> works with my breadboard adapter, at least one I buy few months back.
-
-<a href="https://www.aliexpress.com/item/BK3254-Bluetooth-4-1-stereo-audio-module-support-FM-radio-TF-card-U-disk-infrared-remote/32811949610.html">This one</a> has only BT and AUX functionality, it's making popping noise, then the module is switching between internally generated sounds ("bluetooth mode", "AUX in mode") and BT or while switching from BT to AUX, probably need to use the mute pin for muting power amp, buttons are on ADC, in this PDF:  https://github.com/tomaskovacik/kicad-library/blob/master/library/datasheet/F-6888_bk3254/F-6888_BK3254_datasheet.pdf. I need to test this. Module which I receive has these markings: F-6888, V1.2 2016-8-6, so this is not an indication of anything! , shame :(
-
 # TESTED MODULES:
 
 
@@ -203,3 +199,6 @@ X1 on left
 integrated TF card playback; integrated mobile U disk playback; support for internal LINE-IN; support for internal FM radio.
 
 
+<a href="https://www.aliexpress.com/item/1-pcs-BK3254-Bluetooth-Module-4-1-F6888-Stereo-Audio-Module-FM-Radio-TF-Card-U/32833631256.html">This module at aliexpress</a> works with my breadboard adapter, at least one I buy few months back.
+
+<a href="https://www.aliexpress.com/item/BK3254-Bluetooth-4-1-stereo-audio-module-support-FM-radio-TF-card-U-disk-infrared-remote/32811949610.html">This one</a> has only BT and AUX functionality, it's making popping noise, then the module is switching between internally generated sounds ("bluetooth mode", "AUX in mode") and BT or while switching from BT to AUX, probably need to use the mute pin for muting power amp, buttons are on ADC, in this PDF:  https://github.com/tomaskovacik/kicad-library/blob/master/library/datasheet/F-6888_bk3254/F-6888_BK3254_datasheet.pdf. I need to test this. Module which I receive has these markings: F-6888, V1.2 2016-8-6, so this is not an indication of anything! , shame :(
