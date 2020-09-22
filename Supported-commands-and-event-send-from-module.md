@@ -65,7 +65,7 @@ tested on 1.2 board almost all works, check notes below table
 
 
 
-# Commands for modules with firmware 1.4 (currently untested but implemented)
+# Commands for modules with firmware 1.4
 |Serial command |Parameter Description | Instruction Description Function | Responce|
 |---------------|----------------------|----------------------------------|---------|
 |COM+MP3AUTOPLYxx|U plate/ TF Mode: xx : " ON "On Autoplay xx : " OFF "Turn off Autoplay support power-down to save the default open automatically play|Autoplay settings|COM + MP3AUTOPLYON \r\n Autoplay On COM + MP3AUTOPLYOFF\r\n Turn off Autoplay effective immediately|
