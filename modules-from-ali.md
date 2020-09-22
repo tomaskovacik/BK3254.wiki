@@ -10,7 +10,7 @@ take care what module you buy, where are version which did not have support for 
 URL | UART | BT | FM | SD | USB | AUX | BUTTONS | BACK MARKINGS | X1 position | FW version
 ---|--- |---| ---|--- | --- | --- | --- | --- | --- | ---
 [32833631256.html](https://www.aliexpress.com/item/32833631256.html) | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | LEFT | propbably 1.4 - see log
-[32960460914.html](https://www.aliexpress.com/item/32960460914.html) | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | middle | propbably 1.4 - see log
+[32960460914.html](https://www.aliexpress.com/item/32960460914.html) | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | LEFT(on real module) | propbably 1.4 - see log
 
 ---------------------
 [32833631256.html](https://www.aliexpress.com/item/32833631256.html) log:
