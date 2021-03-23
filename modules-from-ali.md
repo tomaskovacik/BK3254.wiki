@@ -7,11 +7,11 @@ take care what module you buy, where are version which did not have support for 
 # TESTED MODULES:
 
 
-URL | UART | BT | FM | SD | USB | AUX | BUTTONS | BACK MARKINGS | X1 position | FW version
----|--- |---| ---|--- | --- | --- | --- | --- | --- | ---
-[32833631256.html](https://www.aliexpress.com/item/32833631256.html) | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | LEFT | propbably 1.4 - see log
-[32960460914.html](https://www.aliexpress.com/item/32960460914.html) | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | LEFT(on real module) | propbably 1.4 - see log
-[BK3266](https://www.aliexpress.com/item/1005001682230861.html)|||||||| F-6988 V2.3 ROHS ||
+MODULE|URL | UART | BT | FM | SD | USB | AUX | BUTTONS | BACK MARKINGS | X1 position | FW version
+---|---|--- |---| ---|--- | --- | --- | --- | --- | --- | ---
+BK3254|[32833631256.html](https://www.aliexpress.com/item/32833631256.html) | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | LEFT | propbably 1.4 - see log
+BK3254|[32960460914.html](https://www.aliexpress.com/item/32960460914.html) | OK | OK | OK | OK | OK | OK | IO | F-6888 V1.2 2016-8-6 | LEFT(on real module) | propbably 1.4 - see log
+BK3266|[1005001682230861.html](https://www.aliexpress.com/item/1005001682230861.html)|||||||| F-6988 V2.3 ROHS ||
 
 ---------------------
 [32833631256.html](https://www.aliexpress.com/item/32833631256.html) log:
